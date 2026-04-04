@@ -1,13 +1,19 @@
-# Wiki Guidelines
+# Wiki guidelines
 
-## Page Naming
-<!-- Naming conventions -->
+This page defines the editing and formatting rules for the SpaceZilla wiki.  
+All contributors should follow these guidelines to maintain consistency and readability.
 
-## Formatting Rules
-<!-- Markdown standards -->
+## Writing style
+* Use serial commas.
+* Use American English.
+* Prefer third person and passive voice.
+* Use lead‑in sentences before blocks of code or configuration examples.
+* Keep explanations concise and technical.
+* Avoid first‑person language unless documenting a known limitation or decision.
 
-## Diagrams
-<!-- How to add diagrams -->
+These rules do not apply when quoting external sources.
 
-## Consistency Rules
-<!-- Tone, structure, and style expectations -->
+## Editing rules
+* Never use level 1 section headings (`#`).  
+  All pages must begin with a level 2 heading (`##`) as the top‑level section.
+* If a page contains more than three section headings, add a table of contents using the following format:
