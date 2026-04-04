@@ -1,5 +1,3 @@
-# Backend (pyion Integration)
-
 ## Overview
 <!-- Purpose of the backend layer -->
 
