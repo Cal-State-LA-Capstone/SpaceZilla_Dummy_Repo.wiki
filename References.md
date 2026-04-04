@@ -1,5 +1,3 @@
-# References
-
 ## Standards
 <!-- CCSDS CFDP, ION documentation -->
 
