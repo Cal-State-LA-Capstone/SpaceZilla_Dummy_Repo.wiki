@@ -1,5 +1,3 @@
-# Architecture & Design
-
 ## System Overview
 <!-- High-level architecture description -->
 
