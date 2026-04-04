@@ -1,5 +1,3 @@
-# Integrity & Team Practices
-
 ## Team Values
 <!-- Fairness, communication, transparency -->
 
