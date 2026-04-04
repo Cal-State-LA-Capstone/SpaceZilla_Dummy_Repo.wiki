@@ -1,5 +1,3 @@
-# Contributing Guide
-
 ## How to Contribute
 <!-- Steps for contributing to the project -->
 
