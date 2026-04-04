@@ -1,5 +1,3 @@
-# User Guide
-
 ## Launching the GUI
 <!-- How to start the application -->
 
