@@ -1,5 +1,3 @@
-# Frontend (PySide6 GUI)
-
 ## Overview
 <!-- Purpose of the GUI layer -->
 
