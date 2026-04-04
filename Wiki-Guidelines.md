@@ -16,6 +16,11 @@ These rules do not apply when quoting external sources.
 * Never use level 1 section headings (`#`).  
   All pages must begin with a level 2 heading (`##`) as the top‑level section.
 * If a page contains more than three section headings, add a table of contents using the following format:
+
+```markdown
+### Required table of contents format
+All pages with more than three section headings must include a table of contents using the following structure:
+
 ```markdown
 ## Contents
 * [Some h2 section](#some-h2-section)
