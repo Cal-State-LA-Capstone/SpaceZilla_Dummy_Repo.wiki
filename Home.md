@@ -1,32 +1,25 @@
+## SpaceZilla wiki
 
-# SpaceZilla Wiki
+Welcome to the official documentation for SpaceZilla, a senior design project developed in collaboration with JPL.
 
-Welcome to the official documentation for **SpaceZilla**, a senior design project developed in collaboration with **JPL**.
-
-SpaceZilla provides a modern **GUI for the CCSDS CFDP protocol**, built on top of **ION** using **pyion** for backend functionality and **PySide6** for the graphical interface.
-
----
+SpaceZilla provides a graphical interface for the CCSDS CFDP protocol, built on top of ION using pyion for backend functionality and PySide6 for the user interface.
 
 ## Documentation
-- [[Introduction]]
-- [[Getting Started]]
-- [[Configuration]]
-- [[User Guide]]
-
----
+* [[Introduction]]
+* [[Getting started]]
+* [[Configuration]]
+* [[User guide]]
 
 ## Development
-- [[Architecture & Design]]
-- [[Backend (pyion Integration)]]
-- [[Frontend (PySide6 GUI)]]
-- [[Testbed]]
-- [[Development Guide]]
+* [[Architecture and design]]
+* [[Backend (pyion integration)]]
+* [[Frontend (PySide6 GUI)]]
+* [[Testbed]]
+* [[Development guide]]
 
----
-
-## Community & Project Management
-- [[Contributing Guide]]
-- [[Wiki Guidelines]]
-- [[Roadmap]]
-- [[Integrity & Team Practices]]
-- [[References]]
+## Community and project management
+* [[Contributing guide]]
+* [[Wiki guidelines]]
+* [[Roadmap]]
+* [[Integrity and team practices]]
+* [[References]]
