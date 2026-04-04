@@ -1,5 +1,3 @@
-# Configuration
-
 ## CFDP Entity Setup
 <!-- How to configure local/remote CFDP entities -->
 
