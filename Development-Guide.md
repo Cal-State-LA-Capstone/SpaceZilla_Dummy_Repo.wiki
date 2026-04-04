@@ -1,5 +1,3 @@
-# Development Guide
-
 ## Repository Structure
 <!-- Explain folder layout -->
 
