@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Prerequisites
 <!-- Python version, OS requirements, dependencies -->
 
