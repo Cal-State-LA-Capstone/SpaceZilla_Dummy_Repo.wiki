@@ -1,4 +1,3 @@
-## Wiki guidelines
 
 This page defines the editing and formatting rules for the SpaceZilla wiki.  
 All contributors should follow these guidelines to maintain consistency and readability.
