@@ -1,5 +1,3 @@
-# Testbed
-
 ## Overview
 <!-- Purpose of the testbed -->
 
