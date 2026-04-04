@@ -1,4 +1,3 @@
-## Introduction
 
 ## Overview
 <!-- Describe SpaceZilla, CFDP, ION, pyion, and PySide6 -->
