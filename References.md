@@ -1,4 +1,3 @@
-## References
 
 This page collects all external and internal references used throughout the SpaceZilla project. It serves as a central library for documentation, standards, tools, and resources that support development, testing, DevOps, and user workflows.
 
