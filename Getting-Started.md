@@ -9,13 +9,17 @@ This page provides installation and setup instructions for the dependencies requ
   * [If you are not using Ubuntu](#if-you-are-not-using-ubuntu)
 * [Installing MBEDTLS](#installing-mbedtls)
 * [Building MBEDTLS](#building-mbedtls)
+  * [MODIFY AND BUILD – MBEDTLS](#modify-and-build--mbedtls)
 * [Installing ION](#installing-ion)
 * [Building ION](#building-ion)
+  * [Note on experimental ION builds](#note-on-experimental-ion-builds)
 * [Installing pyion](#installing-pyion)
 * [Building pyion](#building-pyion)
 * [Installing PySide6](#installing-pyside6)
 * [Running the application](#running-the-application)
 * [General notes](#general-notes)
+* [Additional resources](#additional-resources)
+* [Next steps](#next-steps)
 
 ---
 
@@ -195,8 +199,96 @@ All other build steps remain the same.
 ## Installing pyion
 <!-- Installation instructions -->
 
-## Installing SpaceZilla
+Return to the parent directory before cloning pyion.
+
+Clone the required version of pyion:
+
+git clone --branch v4.1.4-a.2 https://github.com/nasa-jpl/pyion.git
+
+Enter the pyion directory after cloning.
+
+---
+
+## Building pyion
+
+Several environment variables must be set before installation.
+
+Set the variables as shown below, replacing paths with the appropriate locations:
+
+export ION_HOME=/path/to/your/ION-installation
+
+unset LD_LIBRARY_PATH
+
+export PYION_BP_VERSION=BPv7
+
+export PYION_HOME=/path/to/your/pyion/directory
+
+
+To install pyion:
+
+python3 setup.py install --user
+
+This command should be executed from within the pyion directory.
+
+---
+
+## Installing PySide6
+
+PySide6 is required for the SpaceZilla graphical interface.  
+Although PySide6 typically expects a virtual environment, pyion does not behave correctly when a virtual environment is active. For this reason, PySide6 should be installed system‑wide.
+
+To install PySide6:
+
+sudo pip install pyside6 --break-system-packages
+
+PySide6 Designer can be launched with:
+
+pyside6-designer
+
+---
+
+## Running the application
+
+After all dependencies are installed, SpaceZilla can be launched from the project directory using Python.  
+Additional instructions for running the GUI will be provided in the User guide page.
+
+---
+
+## General notes
+
+* Running terminals from within the pyion directory may reduce module path issues.
+* A simple test environment can be created using:
+
+ionstart -I loopback.rc
+
+
+
+## Additional resources
+
+The links below provide official documentation for the tools and libraries used in SpaceZilla.  
+These links are included here for convenience and are also listed on the **References** page.
+
+### PySide6 (Qt for Python)
+https://doc.qt.io/qtforpython-6/gettingstarted.html
+
+### pyion documentation
+https://app.readthedocs.org/projects/pyion/downloads/pdf/latest/
+
+### ION‑DTN documentation
+https://ion-dtn.readthedocs.io/en/ion-open-source-4.1.4-b.1/
+
+## Next steps
+
+After completing the installation steps in this guide, continue with the following pages:
+
+* [[Configuration]] — learn how to set up CFDP entities and ION nodes  
+* [[User guide]] — instructions for launching and using the SpaceZilla GUI  
+* [[Architecture and design]] — overview of the system’s structure and components  
+
+These pages provide the information needed to configure the environment, run the application, and understand how SpaceZilla interacts with ION and pyion.
+
+<!-- ## Installing SpaceZilla -->
 <!-- How to clone and run the project -->
 
-## Running the Application
+<!-- ## Running the Application -->
 <!-- Commands or steps to launch the GUI -->
