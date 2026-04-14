@@ -17,6 +17,7 @@ This page provides installation and setup instructions for the dependencies requ
 * [Building pyion](#building-pyion)
 * [Installing PySide6](#installing-pyside6)
 * [Running the application](#running-the-application)
+* [Setting up Docker (optional)](#setting-up-docker-optional)
 * [General notes](#general-notes)
 * [Additional resources](#additional-resources)
 * [Next steps](#next-steps)
@@ -251,6 +252,80 @@ pyside6-designer
 
 After all dependencies are installed, SpaceZilla can be launched from the project directory using Python.  
 Additional instructions for running the GUI will be provided in the User guide page.
+
+---
+
+## Setting up Docker (optional)
+
+Docker provides an alternative way to run SpaceZilla without manually installing MBEDTLS, ION‑DTN, or pyion.  
+This method is recommended for users who want a faster setup or who prefer containerized environments.
+
+> **Note:**  
+> Use Docker if you want a simplified setup or if you are running on WSL2 or a VM and prefer not to install dependencies manually.  
+> Use the manual installation path if you plan to work directly with ION, pyion, or CFDP internals.  
+> For more details on how SpaceZilla interacts with these components, see the [[Architecture and design]] page.
+
+The following instructions describe how to set up Docker on Ubuntu and run SpaceZilla using the entrypoint workflow.
+
+### 1. Install git and uv
+
+sudo apt install git
+sudo snap install astral-uv --classic
+
+### 2. Set up Docker Engine
+
+Copy and run the following block exactly as written:
+
+### Add Docker's official GPG key:
+
+sudo apt update  
+sudo apt install ca-certificates curl  
+sudo install -m 0755 -d /etc/apt/keyrings  
+sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc  
+sudo chmod a+r /etc/apt/keyrings/docker.asc  
+
+### Add the repository to Apt sources:
+
+sudo tee /etc/apt/sources.list.d/docker.sources <<EOF  
+Types: deb  
+URIs: https://download.docker.com/linux/ubuntu  
+Suites: (. /etc/os-release && echo "{UBUNTU_CODENAME:-$VERSION_CODENAME}")  
+Components: stable  
+Architectures: $(dpkg --print-architecture)  
+Signed-By: /etc/apt/keyrings/docker.asc  
+EOF  
+
+sudo apt update  
+
+Then install Docker:
+
+sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+
+Verify the installation:
+
+sudo docker run hello-world
+
+### 3. Pull from the entrypoint branch
+
+git clone -b feature/entrypoint https://github.com/Cal-State-LA-Capstone/SpaceZilla-DTN-OVER-CFDP.git
+
+### 4. Sync uv
+
+uv sync && uv sync --only-dev
+
+### 5. Set up Docker (first time)  
+Add your user to the Docker group:
+
+sudo usermod -aG docker $USER
+
+Log out and back in, then test:
+
+docker info
+
+### 6. Run the application  
+From inside the project directory:
+
+uv run main.py
 
 ---
 
