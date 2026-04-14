@@ -1,5 +1,5 @@
 
-## SpaceZilla Wiki
+### SpaceZilla Wiki
 
 Welcome to the official documentation for **SpaceZilla**, a senior design project developed in collaboration with **JPL**.
 
