@@ -1,4 +1,3 @@
-## Getting started
 
 This page provides installation and setup instructions for the dependencies required to run SpaceZilla. The steps below describe how to install MBEDTLS, ION‑DTN, pyion, and PySide6 on Ubuntu. These instructions are based on the project’s Quick Start Guide and have been adapted for clarity and consistency.
 
