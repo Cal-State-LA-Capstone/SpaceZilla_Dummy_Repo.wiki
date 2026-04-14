@@ -1,4 +1,3 @@
-## User guide
 
 This page describes how to launch the SpaceZilla application, send files using CFDP, monitor transfers, and interpret CFDP transaction states. It also includes troubleshooting guidance for common issues. Users should complete the installation steps in the Getting started page before continuing.
 
