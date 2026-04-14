@@ -1,4 +1,3 @@
-## Contributing guide
 
 This page describes the expectations, workflow, and guidelines for contributing to the SpaceZilla project. It is intended for all team members and provides a high‑level overview of how to contribute effectively. For detailed DevOps workflow, CI/CD behavior, and GitOps practices, see the [[DevOps & GitOps Workflow]] page.
 
