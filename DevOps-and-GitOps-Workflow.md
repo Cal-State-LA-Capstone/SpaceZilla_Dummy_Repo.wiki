@@ -511,7 +511,8 @@ After reviewing the DevOps workflow, you may want to continue with:
 
 * [[Contributing guide]] — expectations for contributors, PR rules, and collaboration norms  
 * [[Development guide]] — how to build, run, and develop SpaceZilla locally  
-* [[Testbed]] — how integration and E2E tests run on the distributed environment  
+* [[Testbed]] — how integration and E2E tests run on the distributed environment 
+* [[Feature Development Guide]] - instructions on adding new features to SpaceZilla 
 
 These pages provide the information needed to contribute effectively, understand the system architecture, and participate in the CI/CD pipeline.
 
