@@ -1,4 +1,3 @@
-## Feature development guide
 
 This page explains how SpaceZilla’s layers connect and provides step‑by‑step instructions for adding new GUI features, backend logic, IPC endpoints, persistent data, and ION configuration fields. If you are adding a new feature to SpaceZilla, start here.
 
