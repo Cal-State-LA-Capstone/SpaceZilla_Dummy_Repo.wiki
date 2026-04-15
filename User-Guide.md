@@ -168,3 +168,4 @@ If using Docker:
 This page provides the basic workflow for using SpaceZilla.  
 For configuration details, see the [[Configuration]] page.  
 For architectural information, see the [[Architecture and design]] page.
+For developer‑level architecture, startup flow, and environment setup, see the [[Development guide]] page.
