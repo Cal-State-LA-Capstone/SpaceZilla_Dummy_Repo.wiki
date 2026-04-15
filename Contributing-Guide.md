@@ -32,7 +32,7 @@ General workflow:
 8. Request review
 9. Merge after approval
 
-For CI/CD details, see the [[DevOps & GitOps Workflow]] page.
+For CI/CD details, see the [[DevOps and GitOps Workflow]] page.
 
 ---
 
@@ -105,7 +105,7 @@ PRs require:
 * At least one approval  
 * All CI checks passing  
 
-For CI behavior, see [[DevOps & GitOps Workflow]].
+For CI behavior, see [[DevOps and GitOps Workflow]].
 
 ---
 
