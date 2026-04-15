@@ -1,5 +1,12 @@
 
-This page describes the expectations, workflow, and guidelines for contributing to the SpaceZilla project. It is intended for all team members and provides a high‑level overview of how to contribute effectively. For detailed DevOps workflow, CI/CD behavior, and GitOps practices, see the [[DevOps and GitOps Workflow]] page.
+This page describes the expectations, workflow, and guidelines for contributing to the SpaceZilla project. It is intended for all team members and provides a high‑level overview of how to contribute effectively. 
+
+For detailed DevOps workflow, CI/CD behavior, and GitOps practices, see the [[DevOps and GitOps Workflow]] page. 
+ 
+For developer environment setup, architecture, and testing instructions, see the [[Development guide]].
+
+For instructions on adding new GUI features, backend logic, IPC endpoints, or persistent data, see the [[Feature development guide]].
+
 
 ---
 
