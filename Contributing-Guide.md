@@ -176,7 +176,7 @@ uv run main.py
 
 If you get stuck:
 * Check the wiki pages (Getting started, User guide, Configuration)
-* Review the [[DevOps & GitOps Workflow]] page
+* Review the [[DevOps and GitOps Workflow]] page
 * Share error messages or screenshots
 
 Everyone is encouraged to ask questions as this project has many moving parts.
