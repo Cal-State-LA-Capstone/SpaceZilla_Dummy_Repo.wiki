@@ -4,7 +4,7 @@ This page provides a technical overview of SpaceZilla’s architecture, developm
 
 For instructions on adding new features (GUI, backend, IPC, store), see the [[Feature development guide]].
 
-dev branch naming convention:
+dev branch naming convention:  
 `feature/*` - new feature  
 `fix/*` - bug fixes  
 `chore/*` - maintenance, config, tooling  
@@ -219,3 +219,17 @@ SpaceZilla-DTN-OVER-CFDP/
 ├── pyproject.toml
 └── uv.lock
 ```
+---
+
+## Next steps
+
+After reviewing the Development Guide, you may want to continue with:
+
+* [[Feature development guide]] — how to add new GUI, backend, IPC, and store features  
+* [[DevOps and GitOps Workflow]] — branching strategy, CI/CD, and team workflow  
+* [[Testbed]] — how integration and E2E tests run on the distributed environment  
+
+These pages provide the information needed to extend SpaceZilla, understand the full development workflow, and contribute effectively to the codebase.
+
+---
+
