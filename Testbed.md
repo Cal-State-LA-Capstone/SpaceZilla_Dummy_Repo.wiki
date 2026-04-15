@@ -1,6 +1,6 @@
 ## Overview
 <!-- Purpose of the testbed -->
-The testbed provides an available simulation environment for testing SpaceZilla functionalities within different testing scenarios. Through the testbed, we can showcase the behavior of SpaceZilla and its accuracy to our expected product, ensuring that our application meets the quality standards for a file transfer protocol deployed within high-delay environment. (add more later...)
+The testbed provides an available simulation environment for testing SpaceZilla functionalities within different testing scenarios. Through the testbed, we can showcase the behavior of SpaceZilla and its accuracy to our expected product, ensuring that our application meets the quality standards for a file transfer protocol deployed within delay-prone environment. (add more later...)
 
 The testbed itself is comprised of 4 Raspberry PI 5 boards, 1 NetGear GS3960 switch, and 1 GL.iNet router. 
 - Each Raspberry PI board uses Ubuntu 24.02 (gotta fact check that) as its operating system.
