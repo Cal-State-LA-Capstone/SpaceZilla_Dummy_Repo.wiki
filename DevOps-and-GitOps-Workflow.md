@@ -152,20 +152,18 @@ Deploy to Testbed (Automatic)
 
 ### Starting a new feature
 ```bash
-# Check what files changed
-git status
+# Get latest code from main
+git checkout main
+git pull origin main
 
-# Stage all changes for commit
-git add .
+# Create and switch to new branch
+git checkout -b feature/your-feature-name
 
-# Or stage specific files
-git add backend/cfdp_interface/put_operation.py
+# Example for backend team:
+git checkout -b feature/backend-file-transfer
 
-# Commit with descriptive message
-git commit -m "Add CFDP PUT operation wrapper"
-
-# Push to GitHub
-git push origin feature/your-feature-name
+# Example for frontend team:
+git checkout -b feature/frontend-queue-display
 ```
 
 ### Saving your work
@@ -201,7 +199,6 @@ git merge main
 git add .
 git commit -m "Merge latest main into feature branch"
 git push origin feature/your-feature-name
-
 ```
 
 ### Checking PR status
@@ -214,7 +211,6 @@ git log main..HEAD
 
 # See what changed in your branch
 git diff main
-
 ```
 
 ### Making a mistake
@@ -229,7 +225,6 @@ git checkout .
 git checkout main
 git branch -D feature/bad-branch-name
 git checkout -b feature/good-branch-name
-
 ```
 
 ---
