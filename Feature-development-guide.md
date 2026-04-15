@@ -27,9 +27,6 @@ For system architecture, environment setup, and runtime model, see the [[Develop
 * [Extending ION Configuration](#extending-ion-configuration)
 * [Running Tests](#running-tests)
 
-# Contributing — How to Add Features to SpaceZilla
-
-This guide shows you which files to edit and how the layers connect. If you're adding a new feature, start here.
 
 ## How SpaceZilla is Wired Together
 
