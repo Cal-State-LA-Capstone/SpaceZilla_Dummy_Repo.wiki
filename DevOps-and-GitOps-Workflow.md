@@ -23,37 +23,44 @@ For general contribution rules, see the [[Contributing guide]].
 ## Repository structure
 
 ```text
-spacezilla/
-├── .github/workflows/
-│   ├── ci-backend.yml          # Backend CI pipeline
-│   ├── ci-frontend.yml         # Frontend CI pipeline
-│   └── ci-integration.yml      # Integration tests
-│
-├── backend/                    # Backend Team Code
-│   ├── cfdp_interface/
-│   ├── ion_wrapper/
-│   ├── tests/
-│   └── requirements.txt
-│
-├── frontend/                   # Frontend Team Code
-│   ├── ui/
-│   ├── components/
-│   ├── tests/
-│   └── requirements.txt
-│
-├── tests/                      # Testing Team Code
-│   ├── integration/
-│   ├── e2e/
-│   └── testbed/
-│
-├── runtime_logger/             # Shared by all teams
-│
-├── docs/                       # Documentation
-│   ├── SRS.pdf
-│   └── SDD.pdf
-│
-└── scripts/                    # Deployment scripts
-    └── deploy_testbed.sh
+SpaceZilla-DTN-OVER-CFDP/
+├── backend/
+│   ├── __init__.py          — Docker container management (build, start, stop)
+│   ├── fileQueue.py         — CFDP file transfer queue (FileQueue class)
+│   └── test_backend.py      — Legacy test harness
+├── controller.py            — Central orchestrator (boot, shutdown, spawn_peer)
+├── docker/
+│   └── pyion_v414a2.dockerfile  — ION + pyion Docker image
+├── docs/
+│   ├── CONTRIBUTING.md      — Developer guide for adding features
+│   └── SDDandSRD.md
+├── frontend/
+│   ├── __init__.py          — GUI layer (show_node_picker, show_main_window, teardown)
+│   ├── node_picker.py       — Node Picker dialog logic
+│   ├── NodePickerDialog.ui  — Node Picker Qt Designer file
+│   ├── SpaceZilla_ver0/     — Main window UI files and logic
+│   │   ├── spacezilla_main.py
+│   │   ├── ui_spacezilla.py     — Auto-generated (do not hand-edit)
+│   │   ├── SpaceZilla_ver0.ui
+│   │   └── ... (dialog .ui files)
+│   └── test_frontend.py     — Legacy test harness
+├── main.py                  — Entry point (thin launcher)
+├── runtime_logger/
+│   ├── __init__.py          — Exports: setup_logging, get_logger
+│   └── logger.py            — Rotating file + console logging
+├── store/                   — On-disk data layer (JSON files)
+│   ├── __init__.py          — Re-exports from submodules
+│   ├── models.py            — Dataclasses (NodeMeta, NodeConfig, NodeState, etc.)
+│   ├── paths.py             — OS-correct path helpers via platformdirs
+│   ├── nodes.py             — Per-node CRUD operations
+│   ├── globals.py           — App-wide settings and themes
+│   └── rc_fields.py         — ionstart.rc form field definitions
+├── tests/
+│   ├── conftest.py          — Shared fixtures (temp dir for store)
+│   ├── test_store.py        — A/B tests for the store package
+│   └── test_node_picker.py  — Docker check stub tests
+├── pyproject.toml
+└── uv.lock
 ```
 
 ---
