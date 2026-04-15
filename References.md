@@ -152,16 +152,17 @@ These are internal documents and resources stored in the repository.
 - SDD (Software Design Document) — located in `docs/SDD.pdf`
 
 ### Wiki pages
-- [[Getting started]]  
-- [[User guide]]  
+- [[Getting Started]]  
+- [[User Guide]]  
 - [[Configuration]]  
-- [[Architecture and design]]  
+- [[Architecture and Design]]  
 - [[Backend (pyion integration)]]  
 - [[Frontend (PySide6 GUI)]]  
 - [[Testbed]]  
 - [[DevOps and GitOps Workflow]]  
-- [[Contributing guide]]  
-- [[Development guide]]
+- [[Contributing Guide]]  
+- [[Development Guide]]
+- [[Feature Development Guide]]
 
 ---
 
