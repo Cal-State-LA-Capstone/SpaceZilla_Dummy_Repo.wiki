@@ -18,6 +18,7 @@ SpaceZilla provides a modern **GUI for the CCSDS CFDP protocol**, built on top o
 ## Development
 - [[Architecture and Design]]
 - [[Backend (pyion Integration)]]
+- [[Feature Development Guide]]
 - [[Frontend (PySide6 GUI)]]
 - [[Testbed]]
 - [[Development Guide]]
