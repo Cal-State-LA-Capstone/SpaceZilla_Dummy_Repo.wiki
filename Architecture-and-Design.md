@@ -12,3 +12,10 @@
 
 ## Error Handling
 <!-- How errors are surfaced to the GUI -->
+
+---
+For implementation details, environment setup, and testing instructions, see the [[Development Guide]].
+
+For instructions on adding new features, see the [[Feature Development Guide]].
+
+---
