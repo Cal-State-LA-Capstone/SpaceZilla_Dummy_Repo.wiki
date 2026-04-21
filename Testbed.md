@@ -42,8 +42,8 @@ Test Cases:
 - Raspberry PI 5 (x4)
 - NetGear GS3960
 - GL.iNet Slate 7 (GL-BE3600)
-- Long RJ45 Ethernet Patch Cable
-- Short RJ45 Ethernet Patch Cable (x4)
+- Long RJ45 CAT-6 Ethernet Patch Cable
+- Short RJ45 CAT-6 Ethernet Patch Cable (x4)
 - USB-A to USB-C Cable (x4)
 - Power Cable for swtich 
 - Power Cable for router
