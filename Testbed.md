@@ -38,7 +38,7 @@ Testbed Specifications:
 ## Expected Outputs
 <!-- What correct behavior looks like -->
 
-##Testbed Specifications
+## Testbed Specifications
 - Raspberry PI 5 (x4)
 - NetGear GS3960
 - GL.iNet Slate 7 (GL-BE3600)
