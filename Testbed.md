@@ -9,23 +9,6 @@ The testbed itself is comprised of a physical cluster of **4 Raspberry PI 5** bo
 - The NetGear Switch provides link capabilities to establish a working layer 2 interconnection structure.
 - The Gl.iNet router provides routing capabilities to allow external secured network access for each node.
 
-Testbed Specifications:
-- Raspberry PI 5 (x4)
-- NetGear GS3960
-- GL.iNet Slate 7 (GL-BE3600)
-- Long RJ45 Ethernet Patch Cable
-- Short RJ45 Ethernet Patch Cable (x4)
-- USB-A to USB-C Cable (x4)
-- Power Cable for swtich 
-- Power Cable for router
-- Monitor 
-- Keyboard
-- Mouse
-- PLA Filament Network Rack Frame
-- PLA Filament Raspberry PI 5 Rack Mount
-- PLA Filament NetGear GS3960 Rack Mount
-- PLA Filament Gl.iNet Slate 7 Rack Mount
-
 ## Local Testbed Setup
 <!-- How to run ION locally for testing -->
 
