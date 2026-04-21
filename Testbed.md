@@ -51,8 +51,9 @@ Test Cases:
 - Keyboard
 - Mouse
 - PLA Filament Network Rack Frame with Internally Threaded Bolt Holes
-- PLA Filament Raspberry PI 5 Rack Mount (x4)
-- PLA Filament Rack Mount Cover Plates (x4)
+- PLA Filament Raspberry PI 5 Rack Mount Inserts(x4)
+- PLA Filament Rack Mount Faceplate
+- PLA Filament Rack Mount Faceplate Covers (x4)
 - PLA Filament NetGear GS3960 Rack Mount
 - PLA Filament Gl.iNet Slate 7 Rack Mount
 - Button Head Socket Cap Screw with Hex Drive (x4)
