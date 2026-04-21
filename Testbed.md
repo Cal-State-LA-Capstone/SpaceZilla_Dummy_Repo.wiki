@@ -5,7 +5,7 @@ The testbed provides an accessible simulation environment for testing SpaceZilla
 Our testbed architecture follows similarly to that of last year's project, SMTP Gatewaying Across Delay Tolerant Networks (2024-2025), where each of the Raspberry PI boards act as an active/inactive node within a delay-tolerant network with the purpose of representing a typical network that utilize LEO (Low Earth Orbit) and MEO (Medium Earth Orbit) to establish connections to deployed spacecraft and prospective Lunar/Martian endpoints. Due to the conditions that are commonly found within deep-space transmission, the testbed is designed to simulate high latency times and packet loss. The Raspberry PI cluster has ION (Interplanetary Overlay Network) installed through PyION as well as CFDP (CCSDS File Transfer Protocol) to accomodata the dependencies that SpaceZilla is reliant on.
 
 The testbed itself is comprised of a physical cluster of **4 Raspberry PI 5** boards, **1 NetGear GS3960** switch, and **1 GL.iNet Slate 7 (GL-BE3600)** router. 
-- Each Raspberry PI board uses **Ubuntu 24.04.02 LTS** as its operating system.
+- Each Raspberry PI board uses **Ubuntu 24.04.02 LTS** as its operating system at the time of writing this.
 - The NetGear Switch provides link capabilities to establish a working layer 2 interconnection structure.
 - The Gl.iNet router provides routing capabilities to allow external secured network access for each node.
 
