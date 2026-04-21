@@ -11,12 +11,27 @@ The testbed itself is comprised of a physical cluster of **4 Raspberry PI 5** bo
 
 ## Local Testbed Setup
 <!-- How to run ION locally for testing -->
+-- get from primer doc --
 
 ## JPL Testbed
 <!-- How to connect to or simulate JPL testbed -->
+Using the testbed is as easy as simply arriving to the Advanced Electronics Lab on campus and going to the station with our network rack present (if it's still there of course and hasn't been discarded). The Raspberry PI connected to the monitor should always be on so you should be able to turn on the monitor and login to the PI.
+
+If you cannot access the testbed physically, there is a remote connection option put in place using TailScale. We use TailScale in order to establish a secure connection to the testbed without the need for your device to exist within the localized network the testbed exists within.
+
+To connect to the testbed remotely, you will need to 
+- Create an account with TailScale using either your email or GitHub account. 
+- do later
 
 ## Test Scenarios
 <!-- List of test cases -->
+Test Cases:
+
+- Local GUI to GUI
+- Local GUI -> Unknown Node -> Local GUI
+- Local GUI -> Unknown Node -> Unknown Node -> Local GUI
+- Local GUI to Separate VLAN to GUI
+- Local GUI to Externa GUI (Separate Public Network)
 
 ## Expected Outputs
 <!-- What correct behavior looks like -->
@@ -34,6 +49,6 @@ The testbed itself is comprised of a physical cluster of **4 Raspberry PI 5** bo
 - Keyboard
 - Mouse
 - PLA Filament Network Rack Frame
-- PLA Filament Raspberry PI 5 Rack Mount
+- PLA Filament Raspberry PI 5 Rack Mount (x4)
 - PLA Filament NetGear GS3960 Rack Mount
 - PLA Filament Gl.iNet Slate 7 Rack Mount
