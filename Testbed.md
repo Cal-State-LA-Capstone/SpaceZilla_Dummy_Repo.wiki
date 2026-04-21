@@ -23,6 +23,8 @@ To connect to the testbed remotely, you will need to
 - Create an account with TailScale using either your email or GitHub account. 
 - do later
 
+-- Put the IPs of each pi --
+
 ## Test Scenarios
 <!-- List of test cases -->
 Test Cases:
