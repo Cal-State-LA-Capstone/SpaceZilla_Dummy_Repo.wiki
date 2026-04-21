@@ -37,3 +37,20 @@ Testbed Specifications:
 
 ## Expected Outputs
 <!-- What correct behavior looks like -->
+
+##Testbed Specifications
+- Raspberry PI 5 (x4)
+- NetGear GS3960
+- GL.iNet Slate 7 (GL-BE3600)
+- Long RJ45 Ethernet Patch Cable
+- Short RJ45 Ethernet Patch Cable (x4)
+- USB-A to USB-C Cable (x4)
+- Power Cable for swtich 
+- Power Cable for router
+- Monitor 
+- Keyboard
+- Mouse
+- PLA Filament Network Rack Frame
+- PLA Filament Raspberry PI 5 Rack Mount
+- PLA Filament NetGear GS3960 Rack Mount
+- PLA Filament Gl.iNet Slate 7 Rack Mount
