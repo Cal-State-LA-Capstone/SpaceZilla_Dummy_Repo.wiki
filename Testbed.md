@@ -50,9 +50,9 @@ Test Cases:
 - Dell SK-8115 Wired Mechanical Keyboard
 - Acer MOANUOA Wired Mouse (M-0037-O)
 - PLA Filament Network Rack Frame with Internally Threaded Bolt Holes
-- PLA Filament Raspberry PI 5 Rack Mount Inserts (x4)
+- PLA Filament Raspberry PI 5 Rack Mount Insert (x4)
 - PLA Filament Rack Mount Faceplate
-- PLA Filament Rack Mount Faceplate Covers (x4)
+- PLA Filament Rack Mount Faceplate Cover (x4)
 - PLA Filament NetGear GS308 Rack Mount
 - PLA Filament Gl.iNet Slate 7 Rack Mount
 - Button Head Socket Cap Screw with Hex Drive (0.5 cm diameter, 2 cm length) (x4)
