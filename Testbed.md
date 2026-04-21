@@ -2,7 +2,7 @@
 <!-- Purpose of the testbed -->
 The testbed provides an accessible simulation environment for testing SpaceZilla functionalities within different predefined scenarios. Through the testbed, we can showcase the behavior of SpaceZilla and its accuracy to our expected outcomes, ensuring that our application meets the quality standards for a file transfer protocol deployed within a high-latency, delay-prone network. Configuration, management, and maintenance over the testbed and its components/sub-components are handled by a corresponding testbed sub-team, of whom concurrently oversee the integration pipeline automation (DevOps Workflow) regarding feature development.
 
-Our testbed architecture follows similarly to that of last year's project, SMTP Gatewaying Across Delay Tolerant Networks (2024-2025), where each of the Raspberry PI boards act as an active/inactive node within a delay-tolerant network with the purpose of representing a typical network that utilize LEO (Low Earth Orbit) and MEO (Medium Earth Orbit) to establish connections to deployed spacecraft and prospective Lunar/Martian endpoints. Due to the conditions that are commonly found within deep-space transmission, the testbed is designed to simulate high latency times and packet loss. The Raspberry PI cluster has ION (Interplanetary Overlay Network) installed through PyION as well as CFDP (CCSDS File Transfer Protocol) to accomodata the dependencies that SpaceZilla is reliant on.
+Our testbed architecture follows similarly to that of last year's project, SMTP Gatewaying Across Delay Tolerant Networks (2024-2025), where each of the Raspberry PI boards act as an active/inactive node within a delay-tolerant network with the purpose of representing a typical network that utilize LEO (Low Earth Orbit) and MEO (Medium Earth Orbit) to establish connections to deployed spacecraft and prospective Lunar/Martian endpoints. Due to the conditions that are commonly found within deep-space transmission, the testbed is designed to simulate high latency times and packet loss. The Raspberry PI cluster has ION (Interplanetary Overlay Network) installed through PyION as well as CFDP (CCSDS File Transfer Protocol) to accomadate the dependencies that SpaceZilla is reliant on.
 
 The testbed itself is comprised of a physical cluster of **4 Raspberry PI 5** boards, **1 NetGear GS3960** switch, and **1 GL.iNet Slate 7 (GL-BE3600)** router. 
 - Each Raspberry PI board uses **Ubuntu 24.04.02 LTS** as its operating system at the time of writing this.
@@ -38,7 +38,7 @@ Test Cases:
 ## Expected Outputs
 <!-- What correct behavior looks like -->
 
-## Testbed Specifications
+## Testbed Specifications & Additional Information
 - Raspberry PI 5 (x4)
 - NetGear GS3960
 - GL.iNet Slate 7 (GL-BE3600)
@@ -50,7 +50,12 @@ Test Cases:
 - Monitor 
 - Keyboard
 - Mouse
-- PLA Filament Network Rack Frame
+- PLA Filament Network Rack Frame with Internally Threaded Bolt Holes
 - PLA Filament Raspberry PI 5 Rack Mount (x4)
+- PLA Filament Rack Mount Cover Plates (x4)
 - PLA Filament NetGear GS3960 Rack Mount
 - PLA Filament Gl.iNet Slate 7 Rack Mount
+- Button Head Socket Cap Screw with Hex Drive (x4)
+- Flat Head Socket Cap Screw with Hex Drive (x8)
+- Screw Washer (x4)
+- Hex Nut (x4)
