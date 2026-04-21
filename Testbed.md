@@ -55,7 +55,7 @@ Test Cases:
 - PLA Filament Rack Mount Faceplate Cover (x4)
 - PLA Filament NetGear GS308 Rack Mount
 - PLA Filament GL.iNet Slate 7 Rack Mount
-- Button Head Socket Cap Screw with Hex Drive (0.5 cm diameter, 2 cm length) (x4)
-- Flat Head Socket Cap Screw with Hex Drive (0.3 cm diameter, 1 cm length) (x8)
+- Button Head Socket Screw (0.5 cm diameter, 2 cm length) (x4)
+- Flat Head Socket Screw (0.3 cm diameter, 1 cm length) (x8)
 - Screw Washer (1 cm diameter) (x4)
 - Hex Nut (0.8 cm width vertex-to-vertex) (x4)
