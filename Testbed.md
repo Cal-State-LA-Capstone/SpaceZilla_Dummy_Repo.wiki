@@ -4,7 +4,7 @@ The testbed provides an accessible simulation environment for testing SpaceZilla
 
 Our testbed architecture follows similarly to that of last year's project, SMTP Gatewaying Across Delay Tolerant Networks (2024-2025), where each of the Raspberry PI boards act as an active/inactive node within a delay-tolerant network with the purpose of representing a typical network that utilize LEO (Low Earth Orbit) and MEO (Medium Earth Orbit) to establish connections to deployed spacecraft and prospective Lunar/Martian endpoints. Due to the conditions that are commonly found within deep-space transmission, the testbed is designed to simulate high latency times and packet loss. The Raspberry PI cluster has ION (Interplanetary Overlay Network) installed through PyION as well as CFDP (CCSDS File Transfer Protocol) to accomadate the dependencies that SpaceZilla is reliant on.
 
-The testbed itself is comprised of a physical cluster of **4 Raspberry PI 5** boards, **1 NetGear GS3960** switch, and **1 GL.iNet Slate 7 (GL-BE3600)** router. 
+The testbed itself is comprised of a physical cluster of **4 Raspberry PI 5** boards, **1 NetGear GS308** switch, and **1 GL.iNet Slate 7 (GL-BE3600)** router. 
 - Each Raspberry PI board uses **Ubuntu 24.04.02 LTS** as its operating system at the time of writing this.
 - The NetGear Switch provides link capabilities to establish a working layer 2 interconnection structure.
 - The Gl.iNet router provides routing capabilities to allow external secured network access for each node.
@@ -40,23 +40,22 @@ Test Cases:
 
 ## Testbed Specifications & Additional Information
 - Raspberry PI 5 (x4)
-- NetGear GS3960
+- NetGear GS308
 - GL.iNet Slate 7 (GL-BE3600)
-- Long RJ45 CAT-6 Ethernet Patch Cable
-- Short RJ45 CAT-6 Ethernet Patch Cable (x4)
-- USB-A to USB-C Cable (x4)
-- Power Cable for swtich 
-- Power Cable for router
-- Monitor 
-- Keyboard
-- Mouse
+- 116 cm RJ45 CAT-6 Ethernet Patch Cable
+- 14.5 cm RJ45 CAT-6 Ethernet Patch Cable (x4)
+- USB-C to USB-C Power Cables (x5)
+- 12V 0.5A AC/DC Power Adapter 
+- Dell SE2722HX 27" Full HD Monitor
+- Dell SK-8115 Keyboard
+- Acer MOANUOA Wired Mouse (M-0037-O)
 - PLA Filament Network Rack Frame with Internally Threaded Bolt Holes
-- PLA Filament Raspberry PI 5 Rack Mount Inserts(x4)
+- PLA Filament Raspberry PI 5 Rack Mount Inserts (x4)
 - PLA Filament Rack Mount Faceplate
 - PLA Filament Rack Mount Faceplate Covers (x4)
-- PLA Filament NetGear GS3960 Rack Mount
+- PLA Filament NetGear GS308 Rack Mount
 - PLA Filament Gl.iNet Slate 7 Rack Mount
-- Button Head Socket Cap Screw with Hex Drive (x4)
-- Flat Head Socket Cap Screw with Hex Drive (x8)
-- Screw Washer (x4)
-- Hex Nut (x4)
+- Button Head Socket Cap Screw with Hex Drive (0.5 cm diameter, 2 cm length) (x4)
+- Flat Head Socket Cap Screw with Hex Drive (??? x 1 cm length)(x8)
+- Screw Washer (1 cm diameter) (x4)
+- Hex Nut (0.8 cm width vertex-to-vertex) (x4)
