@@ -47,7 +47,7 @@ Test Cases:
 - USB-C to USB-C Power Cables (x5)
 - 12V 0.5A AC/DC Power Adapter 
 - Dell SE2722HX 27" Full HD Monitor
-- Dell SK-8115 Keyboard
+- Dell SK-8115 Wired Mechanical Keyboard
 - Acer MOANUOA Wired Mouse (M-0037-O)
 - PLA Filament Network Rack Frame with Internally Threaded Bolt Holes
 - PLA Filament Raspberry PI 5 Rack Mount Inserts (x4)
