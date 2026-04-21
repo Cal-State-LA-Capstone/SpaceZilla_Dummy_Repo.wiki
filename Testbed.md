@@ -42,7 +42,7 @@ Test Cases:
 - Raspberry PI 5 (x4)
 - NetGear GS308
 - GL.iNet Slate 7 (GL-BE3600)
-- 116 cm RJ45 CAT-6 Ethernet Patch Cable
+- 120 cm RJ45 CAT-6 Ethernet Patch Cable
 - 14.5 cm RJ45 CAT-6 Ethernet Patch Cable (x4)
 - USB-C to USB-C Power Cables (x5)
 - 12V 0.5A AC/DC Power Adapter 
