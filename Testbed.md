@@ -41,7 +41,6 @@ As per last year's project's wiki:
 > [!NOTE]
 > [Section 4.4 of the IPNSIG SSI Architecture and Governance Report](https://drive.google.com/file/d/1anMcVEqXjNtk5gdo_qce28SowusXKkfi/view) concludes that "IPv6 should be the only IP version used in space" (p. 17). Ideally, the Mars hosts should only have IPv6 addresses, but as of v4.1.3s, ION does not support IPv6 addresses, so IPv4 is used for convenience.
 
-The non-gateways host their world's root DNS server and a mail server for a local-world domain. The gateways host a mail server for an off-world domain and run ION and bpmail.
 
 ## Test Scenarios
 <!-- List of test cases -->
