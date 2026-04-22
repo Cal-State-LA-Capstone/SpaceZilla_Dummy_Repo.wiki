@@ -76,3 +76,6 @@ Test Cases:
 - Flat Head Socket Screw (0.3 cm diameter, 1 cm length) (x8)
 - Screw Washer (1 cm diameter) (x10)
 - Hex Nut (0.8 cm width vertex-to-vertex) (x16)
+
+For future teams:
+I highly encourage you to modify the testbed in any way you see fit. Going from what it had initially been (a spaghetti of power and ethernet cables haphazardly thrown together with some microcontroller boards) to what it is now is an incredible improvement, however it still needs some work. For example, the wire management can be cleaner and the rack itself can be extended to allow for more mounts to be added, just to name a few. 
