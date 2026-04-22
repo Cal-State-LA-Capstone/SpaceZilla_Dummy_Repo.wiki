@@ -15,12 +15,19 @@ The testbed itself is comprised of a physical cluster of **4 Raspberry PI 5** bo
 
 ## JPL Testbed
 <!-- How to connect to or simulate JPL testbed -->
-Using the testbed is as easy as simply arriving to the Advanced Electronics Lab on campus and going to the station with our network rack present (if it's still there of course and hasn't been discarded). The Raspberry PI connected to the monitor should always be on so you should be able to turn on the monitor and login to the PI.
+Using the testbed is as easy as simply showing up to the Advanced Electronics Lab on campus and going to the station with our network rack present (if it's still there of course and hasn't been discarded). The Raspberry PI connected to the monitor should always be on so you should be able to turn on the monitor and login to the PI.
 
 If you cannot access the testbed physically, there is a remote connection option put in place using TailScale. We use TailScale in order to establish a secure connection to the testbed without the need for your device to exist within the localized network the testbed exists within.
 
-To connect to the testbed remotely, follow the Remote Testbed Access document here:
-https://docs.google.com/document/d/1q2VL0sY-xQAlfOBYsvhgW6S1bDJHgMpGI6w5xVY9GGc/edit?tab=t.0(url)
+To connect to the testbed remotely:
+1. Download the TailScale client and create an account using your personal email or your GitHub credentials.
+> [!NOTE]
+> CSULA has created their own TailScale subnetwork for other students/faculty to connect to, thus using your school email will prohibit you from joining any other TailScael subnetworks not managed by the university. 
+2. Provide your email or GitHub handle (should be in the form of `github-username@github`, where `github-username` is your username on your GitHub account) to the individual administrating the tail-net. 
+3. TailScale primarily is driven through its browser client. To access the testbed's tail-net, go to ["TailScale"](https://tailscale.com/).
+4. Connect to the testbed via SSH using `ssh device-name@device_ip`, where `device-name` is the name given to the device (found under the `Machines` tab) and `device-ip` is the IP provided to that specified device (should be in the form of `100.X.X.X`).
+> [!NOTE]
+> We designed the tail-net to have sequential remote access between all nodes in the testbed under the basis of security and to avoid complicating remote usage. You should only remote into the `Earth` node then subsequently remote into any of the other three nodes to access those other nodes.
 
 As per last year's project's wiki:
 | Hostname | IP Address | user | Description |
