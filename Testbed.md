@@ -78,4 +78,4 @@ Test Cases:
 - Hex Nut (0.8 cm width vertex-to-vertex) (x16)
 
 For future teams:
-I highly encourage you to modify the testbed in any way you see fit. Going from what it had initially been (a spaghetti of power and ethernet cables haphazardly thrown together with some microcontroller boards) to what it is now is an incredible improvement, however it still needs some work. For example, the wire management can be cleaner and the rack itself can be extended to allow for more mounts to be added, just to name a few. 
+I highly encourage you to modify the testbed in any way you see fit. Going from what it had initially been (a spaghetti of power and ethernet cables haphazardly thrown together with some microcontroller boards) to what it is now is an incredible improvement, however it still needs some work. For example, the wire management can be cleaner and the rack itself can be extended to allow for more mounts to be added, just to name a few. If you feel more inclined to go hands-on within the space of computer networks I'd suggest trying your hand at some kind of modification, no matter how small they may be. 
