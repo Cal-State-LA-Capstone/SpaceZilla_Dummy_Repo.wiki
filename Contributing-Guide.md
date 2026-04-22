@@ -82,7 +82,9 @@ Use clear, descriptive commit messages.
 
 Recommended format:
 
+```
 <type>: <short description>
+```
 
 Examples:
 
