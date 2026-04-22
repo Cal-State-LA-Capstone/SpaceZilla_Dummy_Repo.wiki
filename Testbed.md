@@ -29,6 +29,7 @@ To connect to the testbed remotely:
 > [!NOTE]
 > We designed the tail-net to have sequential remote access between all nodes in the testbed under the basis of security and to avoid complicating remote usage. You should only remote into the `Earth` node then subsequently remote into any of the other three nodes to access those other nodes.
 
+
 As per last year's project's wiki:
 | Hostname | IP Address | user | Description |
 | - | - | - | - |
