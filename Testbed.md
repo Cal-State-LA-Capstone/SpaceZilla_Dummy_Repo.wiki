@@ -22,7 +22,18 @@ If you cannot access the testbed physically, there is a remote connection option
 To connect to the testbed remotely, follow the Remote Testbed Access document here:
 https://docs.google.com/document/d/1q2VL0sY-xQAlfOBYsvhgW6S1bDJHgMpGI6w5xVY9GGc/edit?tab=t.0(url)
 
--- Put the IPs of each pi --
+As per last year's project's wiki:
+| Hostname | IP Address | user | Description |
+| - | - | - | - |
+| rpi503 | 192.168.1.3 | earth | Earth non-gateway |
+| rpi504 | 192.168.1.4 | dtn | Earth Gateway (ipn:4) |
+| rpi505 | 192.168.1.5 | dtn | Mars Gateway (ipn:5) |
+| rpi506 | 192.168.1.6 | mars | Mars non-gateway |
+
+> [!NOTE]
+> [Section 4.4 of the IPNSIG SSI Architecture and Governance Report](https://drive.google.com/file/d/1anMcVEqXjNtk5gdo_qce28SowusXKkfi/view) concludes that "IPv6 should be the only IP version used in space" (p. 17). Ideally, the Mars hosts should only have IPv6 addresses, but as of v4.1.3s, ION does not support IPv6 addresses, so IPv4 is used for convenience.
+
+The non-gateways host their world's root DNS server and a mail server for a local-world domain. The gateways host a mail server for an off-world domain and run ION and bpmail.
 
 ## Test Scenarios
 <!-- List of test cases -->
