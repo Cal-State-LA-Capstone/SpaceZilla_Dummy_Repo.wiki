@@ -82,18 +82,6 @@ SpaceZilla’s GUI is built using PySide6 (Qt for Python).
 
 ---
 
-## Docker & containerization
-
-Used for the entrypoint workflow and testbed deployment.
-
-- Docker Engine installation:  
-  https://docs.docker.com/engine/install/
-- Docker Compose:  
-  https://docs.docker.com/compose/
-- Dockerfile reference:  
-  https://docs.docker.com/engine/reference/builder/
-
----
 
 ## Git, GitHub & DevOps
 
@@ -201,6 +189,18 @@ These resources are optional but helpful for deeper understanding.
 - GitHub Actions examples  
 - Docker best practices  
 - CI/CD patterns (Fowler, ThoughtWorks)
+
+### Docker & containerization
+
+Used for the future entrypoint workflow and testbed deployment.
+
+- Docker Engine installation:  
+  https://docs.docker.com/engine/install/
+- Docker Compose:  
+  https://docs.docker.com/compose/
+- Dockerfile reference:  
+  https://docs.docker.com/engine/reference/builder/
+
 
 ---
 
