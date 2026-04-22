@@ -20,7 +20,7 @@ Using the testbed is as easy as simply arriving to the Advanced Electronics Lab 
 If you cannot access the testbed physically, there is a remote connection option put in place using TailScale. We use TailScale in order to establish a secure connection to the testbed without the need for your device to exist within the localized network the testbed exists within.
 
 To connect to the testbed remotely, follow the Remote Testbed Access document here:
-[text]https://docs.google.com/document/d/1q2VL0sY-xQAlfOBYsvhgW6S1bDJHgMpGI6w5xVY9GGc/edit?tab=t.0(url)
+https://docs.google.com/document/d/1q2VL0sY-xQAlfOBYsvhgW6S1bDJHgMpGI6w5xVY9GGc/edit?tab=t.0(url)
 
 -- Put the IPs of each pi --
 
