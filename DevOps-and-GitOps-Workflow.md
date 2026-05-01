@@ -509,7 +509,6 @@ These links are included here for convenience and are also listed on the **Refer
 
 After reviewing the DevOps workflow, you may want to continue with:
 
-* [[Contributing guide]] — expectations for contributors, PR rules, and collaboration norms  
 * [[Development guide]] — how to build, run, and develop SpaceZilla locally  
 * [[Testbed]] — how integration and E2E tests run on the distributed environment 
 * [[Feature Development Guide]] - instructions on adding new features to SpaceZilla 
