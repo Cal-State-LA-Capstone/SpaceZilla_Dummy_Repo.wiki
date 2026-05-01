@@ -315,7 +315,7 @@ Tests use temporary directories so they never touch real data. See `tests/confte
 After reviewing the Feature Development Guide, you may want to continue with:
 
 * [[Development guide]] — architecture, environment setup, and how SpaceZilla works internally  
-* [[DevOps & GitOps Workflow]] — pull requests, CI/CD, and collaboration practices  
+* [[DevOps and GitOps Workflow]] — pull requests, CI/CD, and collaboration practices  
 * [[Contributing guide]] — expectations for contributors and project-wide norms  
 
 These pages provide the information needed to understand the system architecture, follow team workflows, and contribute new features safely and consistently.
