@@ -1,4 +1,3 @@
-## SpaceZilla-DTN-OVER-CFDP
 
 This page provides a technical overview of SpaceZilla’s architecture, development environment, runtime model, and testing/linting workflows. It is intended for developers who want to understand how the system works internally and how to run, debug, and extend the application.
 
@@ -11,7 +10,6 @@ dev branch naming convention:
 `docs/` - documentation only  
 
 ## Contents
-* [SpaceZilla-DTN-OVER-CFDP](#spacezilla-dtn-over-cfdp)
 * [Getting Started](#getting-started)
   * [Prerequisites](#prerequisites)
   * [Install](#install)
